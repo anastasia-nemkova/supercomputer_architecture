@@ -1,0 +1,9 @@
+.venv
+
+rk4_gl_mpi/rk4_gl_seq
+rk4_gl_mpi/rk4_gl_mpi
+
+quickhull_mpi/quickhull_mpi
+quickhull_mpi/quickhull_seq
+
+**/_tmp_qh.csv
