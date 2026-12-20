@@ -462,7 +462,7 @@ int main(int argc, char** argv) {
 
     if (q_est > 0.9) {
         std::cout << "WARNING: простая итерация сходится медленно (q=" << q_est
-                  << "), увеличьте steps или используйте метод Ньютона\n";
+                  << "), увеличьте steps\n";
     }
 
     if (!st.converged) {

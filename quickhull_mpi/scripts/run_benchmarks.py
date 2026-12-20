@@ -6,7 +6,7 @@ from pathlib import Path
 
 POINT_COUNTS = [1000, 10_000, 100_000, 500_000, 1_000_000]
 PROCS = [1, 2, 4, 8]
-DIST_TYPES = ["uniform_disk" , "circle", "square"] # "uniform_disk" , "circle", "square"
+DIST_TYPES = ["uniform_disk" , "circle", "square"]
 SEED = 42
 REPEATS = 10
 
@@ -150,7 +150,7 @@ def main() -> None:
 
     if tmp_csv.exists():
         tmp_csv.unlink()
-    print(f"\nГотово! Результаты в {RESULTS_DIR}")
+    print(f"\nРезультаты в {RESULTS_DIR}")
 
 
 if __name__ == "__main__":

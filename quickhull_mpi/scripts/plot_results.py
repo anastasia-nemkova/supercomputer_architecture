@@ -79,19 +79,15 @@ def plot_2_seq_vs_mpi1():
     seq = pd.read_csv(RESULTS_DIR / "bench_seq.csv")
     mpi = pd.read_csv(RESULTS_DIR / "bench_mpi.csv")
     
-    # Последовательная версия (усреднённая по всем распределениям)
     seq_avg = seq.groupby('n')['time_sec'].mean().reset_index()
-    
-    # MPI(1) для каждого распределения
+
     mpi1 = mpi[mpi['np'] == 1]
     
     fig, ax = plt.subplots(figsize=(10, 6))
-    
-    # Последовательная версия
+
     ax.plot(seq_avg['n'], seq_avg['time_sec'], 'k-', linewidth=2.5, markersize=8, 
             label='Последовательная версия', marker='o')
-    
-    # MPI(1) для каждого распределения
+ 
     dists = ['uniform_disk', 'circle', 'square']
     colors = ['blue', 'green', 'orange']
     markers = ['s', '^', 'D']
